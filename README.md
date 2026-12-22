@@ -8,7 +8,7 @@ Add to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-harambee-sdk = { git = "https://github.com/harambeeprotocolke/hbrs" }
+harambee-sdk = "0.1.0"
 tokio = { version = "1", features = ["full"] }
 ```
 
